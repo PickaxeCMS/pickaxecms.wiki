@@ -11,7 +11,7 @@
     + Home Page
   * Divisions
   * Sections
-- Infrastructure
+- Serverless Infrastructure
   * [Serverless Framework](https://serverless.com/)
   * API Gateway
   * Lambda
