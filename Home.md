@@ -4,7 +4,7 @@
 
 - Application
   * NavBar
-  * Admin Page
+  * Admin View
     + Icon
     + Fonts
   * Pages
